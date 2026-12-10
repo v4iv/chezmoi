@@ -1,0 +1,138 @@
+
+[[Snippets]]
+  Description = "Python Server (in any directory) at the specified port"
+  Output = ""
+  Tag = []
+  command = "python3 -m http.server <port>"
+
+[[Snippets]]
+  Description = "Print all the paths in $PATH"
+  Output = ""
+  Tag = []
+  command = "echo \"${PATH//:/\\n}\""
+
+[[Snippets]]
+  Description = "Get current local IP address"
+  Output = ""
+  Tag = []
+  command = "ifconfig | grep \"inet \" | grep -v 127.0.0.1 | cut -d\\  -f2"
+
+[[Snippets]]
+  Description = "List all the formulas I have installed with Brew, along with a short description"
+  Output = ""
+  Tag = []
+  command = "brew leaves | xargs brew desc --eval-all"
+
+[[Snippets]]
+  Description = "List all the casks I have installed with Brew, along with a short description"
+  Output = ""
+  Tag = []
+  command = "brew ls --casks | xargs brew desc --eval-all"
+
+[[Snippets]]
+  Description = "Preview Bat Themes"
+  Output = ""
+  Tag = []
+  command = "bat --list-themes | fzf --preview=\"bat --theme={} --color=always <path/to/file>\""
+
+[[Snippets]]
+  Description = "Renders images in the terminal."
+  Output = ""
+  Tag = []
+  command = "catimg -H <height> <path/to/image>"
+
+[[Snippets]]
+  Description = "Dependency tree of all brew formulae installed"
+  Output = ""
+  Tag = []
+  command = "brew leaves | xargs brew deps --tree --installed"
+
+[[Snippets]]
+  Description = "Dependency tree of all brew casks installed"
+  Output = ""
+  Tag = []
+  command = "brew ls --cask | xargs brew deps --tree --installed"
+
+[[Snippets]]
+  Description = "Dependency tree of a brew formula"
+  Output = ""
+  Tag = []
+  command = "brew deps --tree <formula>"
+
+[[Snippets]]
+  Description = "Set DNSCrytp-Proxy DNS for current network"
+  Output = ""
+  Tag = []
+  command = "networksetup -setdnsservers Wi-Fi 127.0.0.1 1.1.1.1 1.0.0.1 2606:4700:4700::1111 2606:4700:4700::1001"
+
+[[Snippets]]
+  Description = "Disable annoying unsafe disk eject warning (requires reboot)"
+  Output = ""
+  Tag = []
+  command = "sudo defaults write /Library/Preferences/SystemConfiguration/com.apple.DiskArbitration.diskarbitrationd.plist DADisableEjectNotification -bool YES && sudo pkill diskarbitrationd"
+
+[[Snippets]]
+  Description = "Change screenshot type to jpg from png to save space."
+  Output = ""
+  Tag = []
+  command = "defaults write com.apple.screencapture type jpg"
+
+[[Snippets]]
+  Description = "Random 32 bit base64 string for use as auth token"
+  Output = ""
+  Tag = []
+  command = "openssl rand -base64 32"
+
+[[Snippets]]
+  Description = "Print top X commands used in the terminal"
+  Output = ""
+  Tag = []
+  command = "history | awk '{print $2}' | sort | uniq -c | sort -nr | head -<value=10>"
+
+[[Snippets]]
+  Description = "Nuke NeoVim Installs"
+  Output = ""
+  Tag = []
+  command = "rm -rf ~/.local/share/nvim ~/.cache/nvim ~/.local/state/nvim"
+
+[[Snippets]]
+  Description = "Brew Formula Dependencies List"
+  Output = ""
+  Tag = []
+  command = "brew deps --include-build --tree $(brew leaves)"
+
+[[Snippets]]
+  Description = "Update Powerlevel10k"
+  Output = ""
+  Tag = []
+  command = "git -C \"${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/themes/powerlevel10k\" pull"
+
+[[Snippets]]
+  Description = "Update fzf-tab"
+  Output = ""
+  Tag = []
+  command = "git -C \"${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/fzf-tab\" pull"
+
+[[Snippets]]
+  Description = "Update zsh-completions"
+  Output = ""
+  Tag = []
+  command = "git -C \"${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/zsh-completions\" pull"
+
+[[Snippets]]
+  Description = "Update zsh-autosuggestions"
+  Output = ""
+  Tag = []
+  command = "git -C \"${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/zsh-autosuggestions\" pull"
+
+[[Snippets]]
+  Description = "Update fast-syntax-highlighting"
+  Output = ""
+  Tag = []
+  command = "git -C \"${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/fast-syntax-highlighting\" pull"
+
+[[Snippets]]
+  Description = "Update zsh-defer"
+  Output = ""
+  Tag = []
+  command = "git -C \"${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/zsh-defer\" pull"

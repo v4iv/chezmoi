@@ -1,0 +1,225 @@
+tap "apple/apple", trusted: true
+tap "darrylmorley/whatcable", trusted: { casks: ["whatcable"] }
+tap "oven-sh/bun"
+tap "strehk/lazyi18n", trusted: true
+tap "yannjor/krabby"
+# Port scanning utility for large networks
+brew "nmap"
+# Organization lookup and server tool (ASN / IPv4 / IPv6 / Prefix / AS Path)
+brew "asn"
+# Clone of cat(1) with syntax highlighting and Git integration
+brew "bat"
+# Resource monitor. C++ version and continuation of bashtop and bpytop
+brew "btop"
+# Insanely fast image printing in your terminal
+brew "catimg"
+# Console-based Audio Visualizer for ALSA
+brew "cava"
+# Versatile and fast Unicode/ASCII/ANSI graphics renderer
+brew "chafa"
+# Manage your dotfiles across multiple diverse machines, securely
+brew "chezmoi"
+# Cross-platform make
+brew "cmake"
+# Console Matrix
+brew "cmatrix"
+# Good-lookin' diffs with diff-highlight and more
+brew "diff-so-fancy"
+# Pack, ship and run any application as a lightweight container
+brew "docker"
+# Modern, maintained replacement for ls
+brew "eza"
+# Simple, fast and user-friendly alternative to find
+brew "fd"
+# SDL2 compatibility layer that uses SDL3 behind the scenes
+brew "sdl2-compat"
+# GNU Transport Layer Security (TLS) Library
+brew "gnutls"
+# LLM inference in C/C++
+brew "llama.cpp"
+# Play, record, convert, and stream many audio and video codecs
+brew "ffmpeg-full"
+# Banner-like program prints strings as ASCII art
+brew "figlet"
+# ISO/IEC 23008-12:2017 HEIF file format decoder and encoder
+brew "libheif"
+# Generate pixel-perfect macOS folder icons in the native style
+brew "folderify"
+# Infamous electronic fortune-cookie generator
+brew "fortune"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# GNU compiler collection
+brew "gcc"
+# GitHub command-line tool
+brew "gh"
+# GNU implementation of the famous stream editor
+brew "gnu-sed"
+# Open source programming language to build simple/reliable/efficient software
+brew "go"
+# Toolkit for creating graphical user interfaces
+brew "gtk+3"
+# Post-modern modal text editor
+brew "helix"
+# User-friendly cURL replacement (command-line HTTP client)
+brew "httpie"
+# Tools and libraries to manipulate images in many formats
+brew "imagemagick-full"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
+# Lazier way to manage everything docker
+brew "lazydocker"
+# Simple terminal UI for git commands
+brew "lazygit"
+# Rainbows and unicorns in your console!
+brew "lolcat"
+# Package manager for the Lua programming language
+brew "luarocks"
+# Utility for directing compilation
+brew "make"
+# Language Server Protocol for Markdown
+brew "marksman"
+# CLI for Mermaid library
+brew "mermaid-cli"
+# Deep clean and optimize your Mac
+brew "mole"
+# Implementation of the Vulkan graphics and compute API on top of Metal
+brew "molten-vk"
+# Feature-rich command-line audio/video downloader
+brew "yt-dlp"
+# Media player based on MPlayer and mplayer2
+brew "mpv"
+# Interactive cheatsheet tool for the command-line
+brew "navi"
+# Fast, highly customisable system info script
+brew "neofetch"
+# Ambitious Vim-fork focused on extensibility and agility
+brew "neovim"
+# Manage multiple Node.js versions
+brew "nvm"
+# Development kit for the Java programming language
+brew "openjdk"
+# Simple command-line snippet manager
+brew "pet"
+# Execute binaries from Python packages in isolated environments
+brew "pipx"
+# PDF rendering library (based on the xpdf-3.0 code base)
+brew "poppler"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.11"
+# Reattach process (e.g., tmux) to background
+brew "reattach-to-user-namespace"
+# Persistent key-value database, with built-in net interface
+brew "redis"
+# SVG rendering tool and library
+brew "resvg"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# Extremely fast tool to remove dupes and other lint from your filesystem
+brew "rmlint"
+# Experimental Rust compiler front-end for IDEs
+brew "rust-analyzer"
+# Rust toolchain installer
+brew "rustup"
+# Prints a steam locomotive if you type sl instead of ls
+brew "sl"
+# Organize software neatly under a single directory tree (e.g. /usr/local)
+brew "stow"
+# Easiest, most secure way to use WireGuard and 2FA
+brew "tailscale"
+# Modernized, complete, self-contained TeX/LaTeX engine
+brew "tectonic"
+# Programmatically correct mistyped console commands
+brew "thefuck"
+# Official tldr client written in Rust
+brew "tlrc"
+# Terminal multiplexer
+brew "tmux"
+# Display directories as trees (with optional color/HTML output)
+brew "tree"
+# Parser generator tool
+brew "tree-sitter-cli"
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
+# Vi 'workalike' with many additional features
+brew "vim"
+# Terminal-based Tetris clone
+brew "vitetris"
+# Internet file retriever
+brew "wget"
+# Blazing fast terminal file manager written in Rust, based on async I/O
+brew "yazi"
+# Shell extension to navigate your filesystem faster
+brew "zoxide"
+# Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.
+brew "oven-sh/bun/bun", trusted: true
+# TUI for managing i18n translation files
+brew "strehk/lazyi18n/lazyi18n"
+# Print pokemon sprites in your terminal
+brew "yannjor/krabby/krabby", trusted: true
+# Transfer files from and to an Android smartphone
+cask "android-file-transfer"
+# Android SDK component
+cask "android-platform-tools"
+# Tool to flash OS images to SD cards & USB drives
+cask "balenaetcher"
+# 3D creation suite
+cask "blender"
+# Anthropic's official Claude AI desktop app
+cask "claude"
+# Terminal-based AI coding assistant
+cask "claude-code"
+# Free app that makes your Internet safer
+cask "cloudflare-warp"
+# App to build and share containerised applications and microservices
+cask "docker-desktop"
+# Collaborative team software
+cask "figma"
+# Web browser
+cask "firefox"
+cask "font-0xproto-nerd-font"
+cask "font-fira-code-nerd-font"
+cask "font-jetbrains-mono-nerd-font"
+cask "font-victor-mono-nerd-font"
+# Terminal emulator that uses platform-native UI and GPU acceleration
+cask "ghostty"
+# Free and open-source image editor
+cask "gimp"
+# 2D and 3D game engine
+cask "godot"
+# Web browser
+cask "google-chrome"
+# Testing client for REST, GraphQL, and HTTP APIs
+cask "httpie-desktop"
+# Free and open-source media player
+cask "iina"
+# Vector graphics editor
+cask "inkscape"
+# Privacy-first, open-source platform for knowledge sharing and management
+cask "logseq"
+# Window manager
+cask "loop"
+# Open-source download manager
+cask "motrix"
+# Open-source software for live streaming and screen recording
+cask "obs"
+# Knowledge base that works on top of a local folder of plain text Markdown files
+cask "obsidian"
+# WebKit based web browser
+cask "orion"
+# GUI client for PostgreSQL databases
+cask "postico"
+# Peer to peer Bitorrent client
+cask "qbittorrent"
+# Team communication and collaboration software
+cask "slack"
+# Web browser focusing on security
+cask "tor-browser"
+# Open-source code editor
+cask "visual-studio-code"
+# Multimedia player
+cask "vlc"
+# Menu bar toolkit with keep-awake, system monitor and volume mixer
+cask "vorssaint"
+# Menu bar app for USB-C cable diagnostics
+cask "whatcable"
