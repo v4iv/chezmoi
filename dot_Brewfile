@@ -2,6 +2,7 @@ tap "apple/apple", trusted: true
 tap "darrylmorley/whatcable", trusted: { casks: ["whatcable"] }
 tap "oven-sh/bun"
 tap "strehk/lazyi18n", trusted: true
+tap "unnipv/tap"
 tap "yannjor/krabby"
 # Port scanning utility for large networks
 brew "nmap"
@@ -23,6 +24,8 @@ brew "chezmoi"
 brew "cmake"
 # Console Matrix
 brew "cmatrix"
+# Secure runtime for JavaScript and TypeScript
+brew "deno"
 # Good-lookin' diffs with diff-highlight and more
 brew "diff-so-fancy"
 # Pack, ship and run any application as a lightweight container
@@ -57,6 +60,12 @@ brew "gh"
 brew "gnu-sed"
 # Open source programming language to build simple/reliable/efficient software
 brew "go"
+# Fast linters runner for Go
+brew "golangci-lint"
+# Language server for `golangci-lint`
+brew "golangci-lint-langserver"
+# Language server for the Go language
+brew "gopls"
 # Toolkit for creating graphical user interfaces
 brew "gtk+3"
 # Post-modern modal text editor
@@ -105,6 +114,8 @@ brew "pet"
 brew "pipx"
 # PDF rendering library (based on the xpdf-3.0 code base)
 brew "poppler"
+# Static type checker for Python
+brew "pyright"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.11"
 # Reattach process (e.g., tmux) to background
@@ -117,16 +128,22 @@ brew "resvg"
 brew "ripgrep"
 # Extremely fast tool to remove dupes and other lint from your filesystem
 brew "rmlint"
+# Extremely fast Python linter, written in Rust
+brew "ruff"
 # Experimental Rust compiler front-end for IDEs
 brew "rust-analyzer"
 # Rust toolchain installer
 brew "rustup"
+# Autoformat shell script source code
+brew "shfmt"
 # Prints a steam locomotive if you type sl instead of ls
 brew "sl"
 # Organize software neatly under a single directory tree (e.g. /usr/local)
 brew "stow"
 # Easiest, most secure way to use WireGuard and 2FA
 brew "tailscale"
+# TOML toolkit written in Rust
+brew "taplo"
 # Modernized, complete, self-contained TeX/LaTeX engine
 brew "tectonic"
 # Programmatically correct mistyped console commands
@@ -155,14 +172,18 @@ brew "zoxide"
 brew "oven-sh/bun/bun", trusted: true
 # TUI for managing i18n translation files
 brew "strehk/lazyi18n/lazyi18n"
+# A calm, keyboard-first terminal client for Pokémon Showdown
+brew "unnipv/tap/pokemon-slowdown", trusted: true
 # Print pokemon sprites in your terminal
 brew "yannjor/krabby/krabby", trusted: true
 # Transfer files from and to an Android smartphone
 cask "android-file-transfer"
 # Android SDK component
 cask "android-platform-tools"
+# Agent orchestration platform
+cask "antigravity"
 # Tool to flash OS images to SD cards & USB drives
-cask "balenaetcher"
+cask "etcher"
 # 3D creation suite
 cask "blender"
 # Anthropic's official Claude AI desktop app
@@ -177,9 +198,13 @@ cask "docker-desktop"
 cask "figma"
 # Web browser
 cask "firefox"
+# 0xProto patched with Nerd Fonts developer icons
 cask "font-0xproto-nerd-font"
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Victor Mono patched with Nerd Fonts developer icons
 cask "font-victor-mono-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -209,12 +234,14 @@ cask "obsidian"
 cask "orion"
 # GUI client for PostgreSQL databases
 cask "postico"
-# Peer to peer Bitorrent client
-cask "qbittorrent"
+# VPN client focusing on security
+cask "protonvpn"
+# Frontend for emulators, game engines and media players (Metal graphics API)
+cask "retroarch-metal"
 # Team communication and collaboration software
 cask "slack"
-# Web browser focusing on security
-cask "tor-browser"
+# Open-source BitTorrent client
+cask "transmission"
 # Open-source code editor
 cask "visual-studio-code"
 # Multimedia player
